@@ -1,0 +1,1375 @@
+{
+ "menu": [
+  {
+   "title": "書寫工具",
+   "description": "",
+   "items": [
+    {
+     "id": "m001",
+     "name": "原子筆",
+     "itemShortName": "原子筆",
+     "printShortName": "原子筆",
+     "price": 35,
+     "description": "原子筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000001（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m001.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000001",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m002",
+     "name": "鉛筆",
+     "itemShortName": "鉛筆",
+     "printShortName": "鉛筆",
+     "price": 15,
+     "description": "鉛筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000002（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m002.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000002",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m003",
+     "name": "鋼筆",
+     "itemShortName": "鋼筆",
+     "printShortName": "鋼筆",
+     "price": 450,
+     "description": "鋼筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000003（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m003.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000003",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m004",
+     "name": "麥克筆",
+     "itemShortName": "麥克筆",
+     "printShortName": "麥克筆",
+     "price": 60,
+     "description": "麥克筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000004（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m004.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000004",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "紙品筆記",
+   "description": "",
+   "items": [
+    {
+     "id": "m005",
+     "name": "筆記本",
+     "itemShortName": "筆記本",
+     "printShortName": "筆記本",
+     "price": 120,
+     "description": "筆記本，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000005（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m005.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000005",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m006",
+     "name": "活頁紙",
+     "itemShortName": "活頁紙",
+     "printShortName": "活頁紙",
+     "price": 90,
+     "description": "活頁紙，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000006（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m006.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000006",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m007",
+     "name": "便利貼",
+     "itemShortName": "便利貼",
+     "printShortName": "便利貼",
+     "price": 45,
+     "description": "便利貼，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000007（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m007.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000007",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m008",
+     "name": "信封",
+     "itemShortName": "信封",
+     "printShortName": "信封",
+     "price": 50,
+     "description": "信封，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000008（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m008.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000008",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "辦公用品",
+   "description": "",
+   "items": [
+    {
+     "id": "m009",
+     "name": "訂書機",
+     "itemShortName": "訂書機",
+     "printShortName": "訂書機",
+     "price": 180,
+     "description": "訂書機，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000009（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m009.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000009",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m010",
+     "name": "迴紋針",
+     "itemShortName": "迴紋針",
+     "printShortName": "迴紋針",
+     "price": 30,
+     "description": "迴紋針，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000010（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m010.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000010",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m011",
+     "name": "剪刀",
+     "itemShortName": "剪刀",
+     "printShortName": "剪刀",
+     "price": 110,
+     "description": "剪刀，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000011（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m011.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000011",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m012",
+     "name": "膠帶",
+     "itemShortName": "膠帶",
+     "printShortName": "膠帶",
+     "price": 55,
+     "description": "膠帶，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000012（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m012.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000012",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "繪圖美術",
+   "description": "",
+   "items": [
+    {
+     "id": "m013",
+     "name": "彩色鉛筆",
+     "itemShortName": "彩色鉛筆",
+     "printShortName": "彩色鉛筆",
+     "price": 260,
+     "description": "彩色鉛筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000013（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m013.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000013",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m014",
+     "name": "水彩顏料",
+     "itemShortName": "水彩顏料",
+     "printShortName": "水彩顏料",
+     "price": 320,
+     "description": "水彩顏料，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000014（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m014.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000014",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m015",
+     "name": "畫筆",
+     "itemShortName": "畫筆",
+     "printShortName": "畫筆",
+     "price": 150,
+     "description": "畫筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000015（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m015.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000015",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m016",
+     "name": "素描本",
+     "itemShortName": "素描本",
+     "printShortName": "素描本",
+     "price": 140,
+     "description": "素描本，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000016（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m016.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000016",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "收納檔案",
+   "description": "",
+   "items": [
+    {
+     "id": "m017",
+     "name": "資料夾",
+     "itemShortName": "資料夾",
+     "printShortName": "資料夾",
+     "price": 65,
+     "description": "資料夾，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000017（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m017.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000017",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m018",
+     "name": "檔案盒",
+     "itemShortName": "檔案盒",
+     "printShortName": "檔案盒",
+     "price": 130,
+     "description": "檔案盒，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000018（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m018.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000018",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m019",
+     "name": "筆袋",
+     "itemShortName": "筆袋",
+     "printShortName": "筆袋",
+     "price": 160,
+     "description": "筆袋，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000019（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m019.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000019",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m020",
+     "name": "後背包",
+     "itemShortName": "後背包",
+     "printShortName": "後背包",
+     "price": 890,
+     "description": "後背包，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000020（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+     "hoverDescription": "",
+     "image": "images/m020.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "barcode": "4710000000020",
+     "variants": [
+      {
+       "spec": "標準",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "標準",
+       "color": "黑",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "藍",
+       "stock": 20
+      },
+      {
+       "spec": "大",
+       "color": "黑",
+       "stock": 20
+      }
+     ],
+     "stock": 80,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  }
+ ],
+ "addons": [
+  {
+   "id": "addon-1",
+   "name": "橡皮擦",
+   "price": 20,
+   "image": "./images/addon-01.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-01.jpg",
+   "barcode": "4710000001001",
+   "stock": 50
+  },
+  {
+   "id": "addon-2",
+   "name": "直尺",
+   "price": 40,
+   "image": "./images/addon-02.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-02.jpg",
+   "barcode": "4710000001002",
+   "stock": 50
+  },
+  {
+   "id": "addon-3",
+   "name": "修正帶",
+   "price": 70,
+   "image": "./images/addon-03.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-03.jpg",
+   "barcode": "4710000001003",
+   "stock": 50
+  },
+  {
+   "id": "addon-4",
+   "name": "螢光筆",
+   "price": 45,
+   "image": "./images/addon-04.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-04.jpg",
+   "barcode": "4710000001004",
+   "stock": 50
+  },
+  {
+   "id": "addon-5",
+   "name": "標籤貼紙",
+   "price": 35,
+   "image": "./images/addon-05.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-05.jpg",
+   "barcode": "4710000001005",
+   "stock": 50
+  },
+  {
+   "id": "addon-6",
+   "name": "書籤",
+   "price": 50,
+   "image": "./images/addon-06.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-06.jpg",
+   "barcode": "4710000001006",
+   "stock": 50
+  }
+ ],
+ "meta": {
+  "sizeChoice": {
+   "title": "規格",
+   "limit": 1
+  },
+  "sweetChoice": {
+   "title": "顏色",
+   "limit": 1
+  },
+  "iceChoice": {
+   "title": "取貨方式",
+   "limit": 1
+  }
+ },
+ "options": {
+  "sizeChoice": [
+   {
+    "name": "標準",
+    "price": 0
+   },
+   {
+    "name": "大",
+    "price": 20
+   },
+   {
+    "name": "小",
+    "price": 0
+   }
+  ],
+  "sweetChoice": [
+   {
+    "name": "藍",
+    "price": 0
+   },
+   {
+    "name": "黑",
+    "price": 0
+   },
+   {
+    "name": "紅",
+    "price": 0
+   },
+   {
+    "name": "白",
+    "price": 0
+   }
+  ],
+  "iceChoice": [
+   {
+    "name": "到店取貨",
+    "price": 0
+   },
+   {
+    "name": "門市詢價",
+    "price": 0
+   }
+  ]
+ },
+ "updatedAt": "2026-12-31"
+}

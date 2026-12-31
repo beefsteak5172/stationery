@@ -1,0 +1,2113 @@
+{
+ "menuVersion": "stationery-20270101-20",
+ "sourceUpdatedAt": "2026-12-31",
+ "generatedAt": "2027-01-01",
+ "note": "文具店暫定範本價含稅，正式營業換正式價格與實拍",
+ "shopName": "文具店（暫定範本）",
+ "items": [
+  {
+   "id": "M001",
+   "storeItemId": "m001",
+   "category": "書寫工具",
+   "name": "原子筆",
+   "rawName": "原子筆",
+   "basePrice": 35,
+   "image": "m001.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "原子筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000001（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000001",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M002",
+   "storeItemId": "m002",
+   "category": "書寫工具",
+   "name": "鉛筆",
+   "rawName": "鉛筆",
+   "basePrice": 15,
+   "image": "m002.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "鉛筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000002（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000002",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M003",
+   "storeItemId": "m003",
+   "category": "書寫工具",
+   "name": "鋼筆",
+   "rawName": "鋼筆",
+   "basePrice": 450,
+   "image": "m003.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "鋼筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000003（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000003",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M004",
+   "storeItemId": "m004",
+   "category": "書寫工具",
+   "name": "麥克筆",
+   "rawName": "麥克筆",
+   "basePrice": 60,
+   "image": "m004.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "麥克筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000004（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000004",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M005",
+   "storeItemId": "m005",
+   "category": "紙品筆記",
+   "name": "筆記本",
+   "rawName": "筆記本",
+   "basePrice": 120,
+   "image": "m005.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "筆記本，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000005（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000005",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M006",
+   "storeItemId": "m006",
+   "category": "紙品筆記",
+   "name": "活頁紙",
+   "rawName": "活頁紙",
+   "basePrice": 90,
+   "image": "m006.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "活頁紙，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000006（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000006",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M007",
+   "storeItemId": "m007",
+   "category": "紙品筆記",
+   "name": "便利貼",
+   "rawName": "便利貼",
+   "basePrice": 45,
+   "image": "m007.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "便利貼，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000007（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000007",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M008",
+   "storeItemId": "m008",
+   "category": "紙品筆記",
+   "name": "信封",
+   "rawName": "信封",
+   "basePrice": 50,
+   "image": "m008.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "信封，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000008（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000008",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M009",
+   "storeItemId": "m009",
+   "category": "辦公用品",
+   "name": "訂書機",
+   "rawName": "訂書機",
+   "basePrice": 180,
+   "image": "m009.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "訂書機，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000009（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000009",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M010",
+   "storeItemId": "m010",
+   "category": "辦公用品",
+   "name": "迴紋針",
+   "rawName": "迴紋針",
+   "basePrice": 30,
+   "image": "m010.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "迴紋針，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000010（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000010",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M011",
+   "storeItemId": "m011",
+   "category": "辦公用品",
+   "name": "剪刀",
+   "rawName": "剪刀",
+   "basePrice": 110,
+   "image": "m011.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "剪刀，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000011（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000011",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M012",
+   "storeItemId": "m012",
+   "category": "辦公用品",
+   "name": "膠帶",
+   "rawName": "膠帶",
+   "basePrice": 55,
+   "image": "m012.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "膠帶，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000012（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000012",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M013",
+   "storeItemId": "m013",
+   "category": "繪圖美術",
+   "name": "彩色鉛筆",
+   "rawName": "彩色鉛筆",
+   "basePrice": 260,
+   "image": "m013.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "彩色鉛筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000013（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000013",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M014",
+   "storeItemId": "m014",
+   "category": "繪圖美術",
+   "name": "水彩顏料",
+   "rawName": "水彩顏料",
+   "basePrice": 320,
+   "image": "m014.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "水彩顏料，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000014（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000014",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M015",
+   "storeItemId": "m015",
+   "category": "繪圖美術",
+   "name": "畫筆",
+   "rawName": "畫筆",
+   "basePrice": 150,
+   "image": "m015.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "畫筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000015（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000015",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M016",
+   "storeItemId": "m016",
+   "category": "繪圖美術",
+   "name": "素描本",
+   "rawName": "素描本",
+   "basePrice": 140,
+   "image": "m016.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "素描本，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000016（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000016",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M017",
+   "storeItemId": "m017",
+   "category": "收納檔案",
+   "name": "資料夾",
+   "rawName": "資料夾",
+   "basePrice": 65,
+   "image": "m017.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "資料夾，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000017（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000017",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M018",
+   "storeItemId": "m018",
+   "category": "收納檔案",
+   "name": "檔案盒",
+   "rawName": "檔案盒",
+   "basePrice": 130,
+   "image": "m018.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "檔案盒，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000018（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000018",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M019",
+   "storeItemId": "m019",
+   "category": "收納檔案",
+   "name": "筆袋",
+   "rawName": "筆袋",
+   "basePrice": 160,
+   "image": "m019.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "筆袋，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000019（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000019",
+   "stock": 80,
+   "active": true
+  },
+  {
+   "id": "M020",
+   "storeItemId": "m020",
+   "category": "收納檔案",
+   "name": "後背包",
+   "rawName": "後背包",
+   "basePrice": 890,
+   "image": "m020.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "規格",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "標準",
+       "rawName": "標準",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "大",
+       "rawName": "大",
+       "price": 20,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "小",
+       "rawName": "小",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "顏色",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "藍",
+       "rawName": "藍",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "黑",
+       "rawName": "黑",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "紅",
+       "rawName": "紅",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "白",
+       "rawName": "白",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "取貨方式",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "到店取貨",
+       "rawName": "到店取貨",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "門市詢價",
+       "rawName": "門市詢價",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "info": "後背包，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000020（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "barcode": "4710000000020",
+   "stock": 80,
+   "active": true
+  }
+ ],
+ "addons": [
+  {
+   "id": "addon-1",
+   "name": "橡皮擦",
+   "price": 20,
+   "image": "addon-01.jpg",
+   "active": true
+  },
+  {
+   "id": "addon-2",
+   "name": "直尺",
+   "price": 40,
+   "image": "addon-02.jpg",
+   "active": true
+  },
+  {
+   "id": "addon-3",
+   "name": "修正帶",
+   "price": 70,
+   "image": "addon-03.jpg",
+   "active": true
+  },
+  {
+   "id": "addon-4",
+   "name": "螢光筆",
+   "price": 45,
+   "image": "addon-04.jpg",
+   "active": true
+  },
+  {
+   "id": "addon-5",
+   "name": "標籤貼紙",
+   "price": 35,
+   "image": "addon-05.jpg",
+   "active": true
+  },
+  {
+   "id": "addon-6",
+   "name": "書籤",
+   "price": 50,
+   "image": "addon-06.jpg",
+   "active": true
+  }
+ ]
+}

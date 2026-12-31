@@ -1,0 +1,38 @@
+{
+ "shopName": "文具店（暫定範本）",
+ "englishName": "STATIONERY TEMPLATE",
+ "slogan": "文具用品，規格顏色自己選，到店取貨。",
+ "intro": "書寫、紙品、辦公、繪圖與收納用品，條碼庫存管理。",
+ "hours": "待提供",
+ "closedDays": "待提供",
+ "address": "待提供",
+ "phone": "待提供",
+ "mapUrl": "待提供",
+ "area": "待提供",
+ "city": "待提供",
+ "orderTypes": [
+  "到店取貨",
+  "門市詢價"
+ ],
+ "delivery": false,
+ "payment": [
+  "現金",
+  "轉帳"
+ ],
+ "transferAccount": "待提供",
+ "paperWidth": "80mm",
+ "colors": {
+  "bg": "#FFFFFF",
+  "primary": "#0284C7",
+  "accent": "#FDE68A"
+ },
+ "tables": [],
+ "lastOrderTime": "待提供",
+ "invoice": "關閉（無統編，不開發票）",
+ "tax": "暫定範本價含稅",
+ "taxId": "無",
+ "ports": {
+  "print": 8873,
+  "boards": 9007
+ }
+}
