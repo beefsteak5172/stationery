@@ -13,6 +13,56 @@ if(document.documentElement)start();else document.addEventListener('DOMContentLo
 document.addEventListener('DOMContentLoaded',function(){var w=document.querySelector('.wel');if(w&&!w.querySelector('img')){var im=document.createElement('img');im.src='images/hero.jpg';im.alt='';im.style.cssText='width:min(92vw,420px);max-height:220px;object-fit:cover;border-radius:16px;margin-bottom:12px';w.insertBefore(im,w.firstChild);swap(im)}});
 })();</script>
 <meta charset="utf-8">
+<!--stationery-fix13-20270101:28-slow-photo-placeholder+52-watermark-->
+<style id="stn-fix13-style">
+img{background:linear-gradient(110deg,#e7e5e4 30%,#f5f5f4 45%,#e7e5e4 60%);background-size:200% 100%;animation:stnShimmer 1.4s linear infinite}
+img[src^="data:image/jpeg"],img[src^="data:image/png"]{animation:none;background:none}
+@keyframes stnShimmer{to{background-position:-200% 0}}
+#stn-watermark{position:fixed;inset:0;z-index:9999;pointer-events:none;background-repeat:repeat;background-size:340px 220px;opacity:1}
+#stn-demo-banner{position:sticky;top:0;z-index:10000;background:#b45309;color:#fff;text-align:center;font-weight:700;padding:8px 12px;font-size:15px}
+</style>
+<script id="stn-fix13">
+(function(){
+var PH='data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e7e5e4"/><stop offset=".5" stop-color="#fafaf9"/><stop offset="1" stop-color="#e7e5e4"/></linearGradient></defs><rect width="400" height="300" fill="url(#g)"/><text x="200" y="145" font-size="22" fill="#78716c" text-anchor="middle" font-family="sans-serif">照片載入中</text><text x="200" y="178" font-size="14" fill="#a8a29e" text-anchor="middle" font-family="sans-serif">文具店</text></svg>');
+var WM='data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="340" height="220"><text x="170" y="115" font-size="26" font-weight="700" fill="rgba(0,0,0,0.07)" text-anchor="middle" font-family="sans-serif" transform="rotate(-24 170 110)">文具店・展示版</text></svg>');
+function data(){return window.__IMG_DATA||window.STATIONERY_IMAGES||null}
+function real(name){var m=data();if(!m)return null;return m['images/'+name]||m[name]||null}
+function fix(img){
+  try{
+    if(!img||img.tagName!=='IMG')return;
+    if(!img.getAttribute('loading'))img.setAttribute('loading','lazy');
+    img.setAttribute('decoding','async');
+    var orig=img.getAttribute('data-stn-orig')||img.getAttribute('src')||'';
+    var mm=orig.match(/images\/([^/?#]+)/);
+    if(!mm)return;
+    var v=real(decodeURIComponent(mm[1]));
+    if(v){if(img.getAttribute('src')!==v)img.src=v;img.removeAttribute('data-stn-orig');}
+    else{img.setAttribute('data-stn-orig',orig);if(img.getAttribute('src')!==PH)img.src=PH;img.setAttribute('data-stn-placeholder','1');}
+  }catch(e){}
+}
+function scan(r){if(!r)return;if(r.tagName==='IMG')fix(r);if(r.querySelectorAll){var a=r.querySelectorAll('img');for(var i=0;i<a.length;i++)fix(a[i])}}
+function addWatermark(){
+  if(document.getElementById('stn-watermark'))return;
+  var d=document.createElement('div');d.id='stn-watermark';d.setAttribute('aria-hidden','true');
+  d.style.backgroundImage='url("'+WM+'")';document.body.appendChild(d);
+}
+function addDemoBanner(){
+  if(!/payment_upload/.test(location.pathname))return;
+  if(document.body&&document.body.innerText.indexOf('展示版，請勿付款')>-1)return;
+  var b=document.createElement('div');b.id='stn-demo-banner';b.textContent='展示版，請勿付款';
+  document.body.insertBefore(b,document.body.firstChild);
+}
+function start(){
+  scan(document);
+  new MutationObserver(function(ms){ms.forEach(function(mu){mu.addedNodes.forEach(scan);if(mu.type==='attributes'&&mu.target.tagName==='IMG'&&!mu.target.getAttribute('data-stn-orig'))fix(mu.target)})}).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src']});
+  var t=setInterval(function(){scan(document);if(document.body){addWatermark();addDemoBanner();}if(data()){scan(document);clearInterval(t)}},300);
+  if(document.body){addWatermark();addDemoBanner();}
+  else document.addEventListener('DOMContentLoaded',function(){addWatermark();addDemoBanner();scan(document)});
+}
+if(document.documentElement)start();else document.addEventListener('DOMContentLoaded',start);
+})();
+</script>
+
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1B4D2E">
 <title>文具店｜精選文具・商品目錄與營業資訊</title>
 <meta name="description" content="文具店：書寫、紙品、辦公、繪圖與收納用品共20項。營業時間待提供。"><meta property="og:type" content="restaurant.restaurant">
@@ -431,7 +481,7 @@ img{max-width:100%}
 <script src="fs-wake.js"></script><!-- ============================================================
   文具店 store.html：YouTube Shorts 風短影音（一按就看）
   用法：把這一整段貼到 store.html 的 <!-- stationery-images-inline -->
-<script src="./images-data.js"></script>
+<script defer src="./images-data.js"></script>
 <script>function _0x34e5(_0x2a1ffb,_0x229ba1){_0x2a1ffb=_0x2a1ffb-0x104;var _0x3eb30f=_0x3eb3();var _0x34e51e=_0x3eb30f[_0x2a1ffb];if(_0x34e5['PEFBvY']===undefined){var _0x4dffc2=function(_0xe67ca){var _0x2845a3='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x5e2a2a='',_0x18036d='';for(var _0x7a7300=0x0,_0x41aa1f,_0x2831f1,_0x2aa912=0x0;_0x2831f1=_0xe67ca['charAt'](_0x2aa912++);~_0x2831f1&&(_0x41aa1f=_0x7a7300%0x4?_0x41aa1f*0x40+_0x2831f1:_0x2831f1,_0x7a7300++%0x4)?_0x5e2a2a+=String['fromCharCode'](0xff&_0x41aa1f>>(-0x2*_0x7a7300&0x6)):0x0){_0x2831f1=_0x2845a3['indexOf'](_0x2831f1);}for(var _0xb43c97=0x0,_0xffd5f3=_0x5e2a2a['length'];_0xb43c97<_0xffd5f3;_0xb43c97++){_0x18036d+='%'+('00'+_0x5e2a2a['charCodeAt'](_0xb43c97)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x18036d);};_0x34e5['XyZhIQ']=_0x4dffc2,_0x34e5['gqQqko']={},_0x34e5['PEFBvY']=!![];}var _0x5cf752=_0x3eb30f[0x0];_0x34e5['TGurFN']!==_0x5cf752&&(_0x34e5['gqQqko']={},_0x34e5['TGurFN']=_0x5cf752);var _0x2e8c0a=_0x34e5['gqQqko'][_0x2a1ffb];return _0x2e8c0a===undefined?(_0x34e51e=_0x34e5['XyZhIQ'](_0x34e51e),_0x34e5['gqQqko'][_0x2a1ffb]=_0x34e51e):_0x34e51e=_0x2e8c0a,_0x34e51e;}(function(_0x5f027f,_0x3199a2){var _0x26d7dc=_0x34e5,_0x3d5fd6=_0x5f027f();while(!![]){try{var _0x417d4c=parseInt(_0x26d7dc(0x11e))/0x1+-parseInt(_0x26d7dc(0x113))/0x2*(-parseInt(_0x26d7dc(0x10e))/0x3)+parseInt(_0x26d7dc(0x119))/0x4*(-parseInt(_0x26d7dc(0x118))/0x5)+parseInt(_0x26d7dc(0x104))/0x6+parseInt(_0x26d7dc(0x108))/0x7+parseInt(_0x26d7dc(0x105))/0x8+-parseInt(_0x26d7dc(0x10b))/0x9*(parseInt(_0x26d7dc(0x115))/0xa);if(_0x417d4c===_0x3199a2)break;else _0x3d5fd6['push'](_0x3d5fd6['shift']());}catch(_0x13ff8f){_0x3d5fd6['push'](_0x3d5fd6['shift']());}}}(_0x3eb3,0x1ea6e),(function(){var _0x99fe11=_0x34e5,_0x18036d=window[_0x99fe11(0x121)]||{};function _0x7a7300(_0x2aa912){var _0x4e13af=_0x99fe11;try{if(_0x2aa912['tagName']===_0x4e13af(0x117)){var _0xb43c97=_0x2aa912[_0x4e13af(0x110)]('src')||'',_0xffd5f3=_0xb43c97[_0x4e13af(0x10d)](/images\/([^/?#]+)/);if(_0xffd5f3&&_0x18036d[decodeURIComponent(_0xffd5f3[0x1])])_0x2aa912['src']=_0x18036d[decodeURIComponent(_0xffd5f3[0x1])];}var _0x49d681=_0x2aa912[_0x4e13af(0x11c)]&&_0x2aa912[_0x4e13af(0x11c)][_0x4e13af(0x122)];if(_0x49d681){var _0x38c695=_0x49d681[_0x4e13af(0x10d)](/images\/([^"')/?#]+)/);if(_0x38c695&&_0x18036d[decodeURIComponent(_0x38c695[0x1])])_0x2aa912['style'][_0x4e13af(0x122)]=_0x4e13af(0x114)+_0x18036d[decodeURIComponent(_0x38c695[0x1])]+'\x22)';}}catch(_0x3c8c12){}}function _0x41aa1f(_0xb10965){var _0x365d51=_0x99fe11;if(!_0xb10965)return;if(_0xb10965[_0x365d51(0x116)]===0x1)_0x7a7300(_0xb10965);var _0x5b9ded=_0xb10965['querySelectorAll']?_0xb10965[_0x365d51(0x124)](_0x365d51(0x11b)):[];for(var _0x2e6e23=0x0;_0x2e6e23<_0x5b9ded[_0x365d51(0x107)];_0x2e6e23++)_0x7a7300(_0x5b9ded[_0x2e6e23]);var _0x8a9255=document[_0x365d51(0x124)](_0x365d51(0x111));for(var _0xfc76bb=0x0;_0xfc76bb<_0x8a9255[_0x365d51(0x107)];_0xfc76bb++){if(_0x18036d['hero.jpg'])_0x8a9255[_0xfc76bb][_0x365d51(0x11c)][_0x365d51(0x122)]=_0x365d51(0x114)+_0x18036d[_0x365d51(0x10a)]+'\x22)';}}function _0x2831f1(){var _0x2235d3=_0x99fe11;_0x41aa1f(document),new MutationObserver(function(_0x27d356){_0x27d356['forEach'](function(_0x54e682){var _0x3fb89f=_0x34e5;_0x54e682[_0x3fb89f(0x11d)][_0x3fb89f(0x120)](_0x41aa1f);if(_0x54e682['type']===_0x3fb89f(0x10f))_0x7a7300(_0x54e682[_0x3fb89f(0x10c)]);});})[_0x2235d3(0x109)](document['documentElement'],{'childList':!![],'subtree':!![],'attributes':!![],'attributeFilter':[_0x2235d3(0x11a),_0x2235d3(0x11c)]});}if(document[_0x99fe11(0x106)]===_0x99fe11(0x112))document[_0x99fe11(0x123)](_0x99fe11(0x11f),_0x2831f1);else _0x2831f1();}()));function _0x3eb3(){var _0x2f2901=['ywrKzwroB2rLCW','nda5mtv3zxH5AuG','re9nq29UDgvUDeXVywrLza','zM9YrwfJAa','u1rbveLptKvswv9jtufhrvm','yMfJA2DYB3vUzeLTywDL','ywrKrxzLBNrmAxn0zw5LCG','CxvLCNLtzwXLy3rVCKfSBa','odq5ody0EhrlzffQ','otu1otKYAwjtDvLV','CMvHzhLtDgf0zq','BgvUz3rO','mta4mdqWmujpqNz1uW','B2jZzxj2zq','AgvYBY5QCgC','odu3n3nlAgDNsq','DgfYz2v0','Bwf0y2G','m1z5rLvhvG','yxr0CMLIDxrLCW','z2v0qxr0CMLIDxrL','lMjNic5ZBa','Bg9HzgLUzW','mZCXndq2ChzqrMPU','DxjSkci','mZq1mgThEgL4zG','BM9Kzvr5Cgu','su1h','otm4otq1tgffqMfd','nfvbrvvwvG','C3jJ','Aw1NlfTZDhLSzsO9iMLTywDLCY8Ixq','C3r5Bgu'];_0x3eb3=function(){return _0x2f2901;};return _0x3eb3();}</script>
 <script id="fivefix-entry">(function(){function fix(){if(innerWidth<=680){var gate=document.getElementById('kiosk-entry');if(gate)gate.style.display='none';document.body.style.overflow='auto'}}fix();setTimeout(fix,800)})();</script>
 <script id="fix3-store">
