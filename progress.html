@@ -128,4 +128,42 @@ new MutationObserver(function(){clearTimeout(timer);timer=setTimeout(run,120)}).
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
 })();
 </script>
+<script>/*watch33-20270101*/
+(function(){
+ if(window.__watch33)return;window.__watch33=1;
+ var MAP={'訂單狀態：NEW':'已收到訂單，等待製作','訂單狀態：WAIT':'已收到訂單，等待製作','訂單狀態：PREP':'商品準備中','訂單狀態：DONE':'商品已完成，請取貨','訂單狀態：VOID':'訂單已作廢','訂單狀態：HOLD':'待驗證：請在官方帳號聊天室傳送驗證碼','訂單狀態：END':'商品已完成','訂單狀態：EXPIRED':'驗證期限已過'};
+ function fix(){
+  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n,nodes=[];
+  while(n=w.nextNode())nodes.push(n);
+  nodes.forEach(function(node){var v=node.nodeValue;if(!v)return;var nv=v;Object.keys(MAP).forEach(function(k){nv=nv.split(k).join(MAP[k])});if(nv!==v)node.nodeValue=nv;});
+ }
+ var timer=null;
+ function queue(){clearTimeout(timer);timer=setTimeout(fix,80)}
+ if(document.body){new MutationObserver(queue).observe(document.documentElement,{childList:true,subtree:true,characterData:true});queue();}
+ else document.addEventListener('DOMContentLoaded',function(){new MutationObserver(queue).observe(document.documentElement,{childList:true,subtree:true,characterData:true});queue();});
+ function store(no,wt){
+  if(!no||!wt)return;
+  ['stationery_prog','stationery_watch'].forEach(function(K){
+   try{var l=JSON.parse(localStorage.getItem(K)||'[]');if(!Array.isArray(l))l=[];
+    var found=false;l.forEach(function(x){if(x&&x.no===no){x.wt=wt;x.ts=Date.now();found=true}});
+    if(!found)l.push({no:no,table:'',ts:Date.now(),wt:wt});
+    localStorage.setItem(K,JSON.stringify(l.slice(-20)));}catch(e){}
+  });
+ }
+ var of=window.fetch;
+ if(of&&!of.__watch33){
+  var nf=function(input,init){
+   var p=of.apply(this,arguments);
+   try{
+    var body=(init&&init.body)||'';
+    if(typeof body==='string'&&body.indexOf('submit_line_order')>-1){
+     p.then(function(r){try{r.clone().json().then(function(d){if(d&&d.ok)store(d.orderNumber||d.orderNo,d.watch)}).catch(function(){})}catch(e){}}).catch(function(){});
+    }
+   }catch(e){}
+   return p;
+  };
+  nf.__watch33=1;window.fetch=nf;
+ }
+})();
+</script>
 </body></html>
