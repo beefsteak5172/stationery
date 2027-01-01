@@ -1,9 +1,9 @@
 {
- "menuVersion": "stationery-20270101-20",
+ "menuVersion": "stationery-20270101-20-clean2",
  "sourceUpdatedAt": "2026-12-31",
  "generatedAt": "2027-01-01",
- "note": "文具店暫定範本價含稅，正式營業換正式價格與實拍",
- "shopName": "文具店（暫定範本）",
+ "note": "文具店含稅，正式營業換正式價格與實拍",
+ "shopName": "文具店（）",
  "items": [
   {
    "id": "M001",
@@ -79,31 +79,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "原子筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000001（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "原子筆，規格、顏色自己選，含稅。條碼 4710000000001。庫存每規格20件。",
    "barcode": "4710000000001",
    "stock": 80,
    "active": true
@@ -182,31 +160,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "鉛筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000002（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "鉛筆，規格、顏色自己選，含稅。條碼 4710000000002。庫存每規格20件。",
    "barcode": "4710000000002",
    "stock": 80,
    "active": true
@@ -285,31 +241,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "鋼筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000003（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "鋼筆，規格、顏色自己選，含稅。條碼 4710000000003。庫存每規格20件。",
    "barcode": "4710000000003",
    "stock": 80,
    "active": true
@@ -388,31 +322,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "麥克筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000004（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "麥克筆，規格、顏色自己選，含稅。條碼 4710000000004。庫存每規格20件。",
    "barcode": "4710000000004",
    "stock": 80,
    "active": true
@@ -491,31 +403,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "筆記本，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000005（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "筆記本，規格、顏色自己選，含稅。條碼 4710000000005。庫存每規格20件。",
    "barcode": "4710000000005",
    "stock": 80,
    "active": true
@@ -594,31 +484,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "活頁紙，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000006（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "活頁紙，規格、顏色自己選，含稅。條碼 4710000000006。庫存每規格20件。",
    "barcode": "4710000000006",
    "stock": 80,
    "active": true
@@ -697,31 +565,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "便利貼，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000007（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "便利貼，規格、顏色自己選，含稅。條碼 4710000000007。庫存每規格20件。",
    "barcode": "4710000000007",
    "stock": 80,
    "active": true
@@ -800,31 +646,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "信封，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000008（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "信封，規格、顏色自己選，含稅。條碼 4710000000008。庫存每規格20件。",
    "barcode": "4710000000008",
    "stock": 80,
    "active": true
@@ -903,31 +727,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "訂書機，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000009（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "訂書機，規格、顏色自己選，含稅。條碼 4710000000009。庫存每規格20件。",
    "barcode": "4710000000009",
    "stock": 80,
    "active": true
@@ -1006,31 +808,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "迴紋針，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000010（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "迴紋針，規格、顏色自己選，含稅。條碼 4710000000010。庫存每規格20件。",
    "barcode": "4710000000010",
    "stock": 80,
    "active": true
@@ -1109,31 +889,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "剪刀，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000011（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "剪刀，規格、顏色自己選，含稅。條碼 4710000000011。庫存每規格20件。",
    "barcode": "4710000000011",
    "stock": 80,
    "active": true
@@ -1212,31 +970,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "膠帶，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000012（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "膠帶，規格、顏色自己選，含稅。條碼 4710000000012。庫存每規格20件。",
    "barcode": "4710000000012",
    "stock": 80,
    "active": true
@@ -1315,31 +1051,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "彩色鉛筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000013（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "彩色鉛筆，規格、顏色自己選，含稅。條碼 4710000000013。庫存每規格20件。",
    "barcode": "4710000000013",
    "stock": 80,
    "active": true
@@ -1418,31 +1132,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "水彩顏料，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000014（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "水彩顏料，規格、顏色自己選，含稅。條碼 4710000000014。庫存每規格20件。",
    "barcode": "4710000000014",
    "stock": 80,
    "active": true
@@ -1521,31 +1213,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "畫筆，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000015（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "畫筆，規格、顏色自己選，含稅。條碼 4710000000015。庫存每規格20件。",
    "barcode": "4710000000015",
    "stock": 80,
    "active": true
@@ -1624,31 +1294,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "素描本，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000016（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "素描本，規格、顏色自己選，含稅。條碼 4710000000016。庫存每規格20件。",
    "barcode": "4710000000016",
    "stock": 80,
    "active": true
@@ -1727,31 +1375,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "資料夾，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000017（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "資料夾，規格、顏色自己選，含稅。條碼 4710000000017。庫存每規格20件。",
    "barcode": "4710000000017",
    "stock": 80,
    "active": true
@@ -1830,31 +1456,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "檔案盒，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000018（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "檔案盒，規格、顏色自己選，含稅。條碼 4710000000018。庫存每規格20件。",
    "barcode": "4710000000018",
    "stock": 80,
    "active": true
@@ -1933,31 +1537,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "筆袋，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000019（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "筆袋，規格、顏色自己選，含稅。條碼 4710000000019。庫存每規格20件。",
    "barcode": "4710000000019",
    "stock": 80,
    "active": true
@@ -2036,31 +1618,9 @@
        "active": true
       }
      ]
-    },
-    {
-     "groupKey": "iceChoice",
-     "title": "取貨方式",
-     "required": true,
-     "limit": 1,
-     "options": [
-      {
-       "id": "I1",
-       "name": "到店取貨",
-       "rawName": "到店取貨",
-       "price": 0,
-       "active": true
-      },
-      {
-       "id": "I2",
-       "name": "門市詢價",
-       "rawName": "門市詢價",
-       "price": 0,
-       "active": true
-      }
-     ]
     }
    ],
-   "info": "後背包，規格、顏色自己選，到店取貨；暫定範本價含稅。條碼 4710000000020（範本條碼，正式營業換正式條碼）。庫存範本每規格20件。",
+   "info": "後背包，規格、顏色自己選，含稅。條碼 4710000000020。庫存每規格20件。",
    "barcode": "4710000000020",
    "stock": 80,
    "active": true
