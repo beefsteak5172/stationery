@@ -184,4 +184,28 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
  if(document.body)start();else document.addEventListener('DOMContentLoaded',start);
 })();
 </script>
+<script>/*watch33prog-20270101*/
+(function(){
+ if(window.__watch33prog)return;window.__watch33prog=1;
+ if(location.pathname.indexOf('progress.html')<0)return;
+ var MAP={HOLD:'待驗證：請在官方帳號聊天室傳送驗證碼',NEW:'已收到訂單，等待製作',WAIT:'已收到訂單，等待製作',PREP:'商品準備中',DONE:'商品已完成，請取貨',VOID:'訂單已作廢',END:'商品已完成',EXPIRED:'驗證期限已過'};
+ function rows(){var out=[];['stationery_prog','stationery_watch'].forEach(function(K){try{(JSON.parse(localStorage.getItem(K)||'[]')||[]).forEach(function(x){if(x&&x.no&&x.wt&&!out.some(function(y){return y.no===x.no}))out.push(x)})}catch(e){}});return out}
+ function card(){
+  var c=document.getElementById('watch33-status');
+  if(!c){c=document.createElement('div');c.id='watch33-status';c.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:99998;background:#fff;border:2px solid #078f44;border-radius:16px;padding:16px;font-family:system-ui,sans-serif;color:#1c1917;box-shadow:0 10px 28px rgba(0,0,0,.22)';document.body.appendChild(c)}
+  return c;
+ }
+ async function poll(){
+  var l=rows();if(!l.length)return;
+  var x=l[l.length-1];
+  try{
+   var r=await (await fetch('https://stationery-proxy.tobehonesttw.workers.dev',{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'line_order_status',orderNo:x.no,watch:x.wt,v:2})})).json();
+   var msg=r&&r.ok?(MAP[r.state]||'訂單狀態查詢中'):'追蹤憑證不符，請從訂購頁重新開啟';
+   card().innerHTML='<div style="font-size:13px;color:#78716c">訂單編號 '+x.no+'</div><div style="font-size:22px;font-weight:900;margin-top:4px">'+msg+'</div>';
+  }catch(e){}
+ }
+ function start(){poll();setInterval(poll,5000)}
+ if(document.body)start();else document.addEventListener('DOMContentLoaded',start);
+})();
+</script>
 </body></html>
